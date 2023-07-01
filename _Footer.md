@@ -2,10 +2,17 @@
 
 ### 其内部HTML5语言格式要求严格，格式如下：   
 
-`<!DOCTYPE html>
-<html leng="en">
-    <head></head>
-    <body></body>
-</html>`   
+
+
+    <!DOCTYPE html>   
+
+    <html leng="en">   
+
+        <head></head>   
+
+        <body></body>   
+
+    </html>  
+
 
 ### 至少以这样的格式来写作，不符合要求的将删除！
